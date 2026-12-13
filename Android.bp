@@ -16,6 +16,10 @@ soong_namespace {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.dpm.api@1.0_vendor",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     stem: "com.qualcomm.qti.dpm.api@1.0",
     owner: "motorola",
     strip: {
@@ -45,6 +49,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -73,6 +81,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@2.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -101,6 +113,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@2.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -130,6 +146,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.imscmservice@2.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -160,6 +180,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -188,6 +212,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -217,6 +245,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -247,6 +279,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.uceservice@2.3",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -278,6 +314,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "deviceInfoServiceModuleNr",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -311,6 +351,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "android.hardware.gatekeeper@1.0-impl-qti",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -343,6 +387,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imscommon",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -390,6 +438,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsdpl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -423,6 +475,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsqimf",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -450,6 +506,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsrcsservice",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -508,6 +568,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsservice",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -556,6 +620,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsvtcore",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -590,6 +658,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsxml",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -617,6 +689,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-rtpcommon",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -646,6 +722,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-rtpcore",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -677,6 +757,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-rtpsl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -709,6 +793,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libC2D2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -736,6 +824,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libc2d30_bltlib",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -763,6 +855,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libcne",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -819,6 +915,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libcneapiclient",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -854,6 +954,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libcneoplookup",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -880,6 +984,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libcneqmiutils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -905,6 +1013,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libconfigdb",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -933,6 +1045,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdpmqmihal",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -965,6 +1081,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdsi_netctrl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1002,6 +1122,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdsutils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1031,6 +1155,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libkeymasterdeviceutils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1060,6 +1188,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libkeymasterprovision",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1089,6 +1221,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libkeymasterutils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1117,6 +1253,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "liblog_vendor",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1143,6 +1283,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "liblqe",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1175,6 +1319,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libmdmcutback",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1211,6 +1359,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libminksocket",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1238,6 +1390,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libmotext_inf",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1267,6 +1423,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libnetmgr",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1297,6 +1457,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libnetmgr_common",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1329,6 +1493,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libnetmgr_nr_fusion",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1361,6 +1529,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libnetmgr_rmnet_ext",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1393,6 +1565,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libnlnetmgr",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1424,6 +1600,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcmaputils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1450,6 +1630,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcrilNr",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1567,6 +1751,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcrilNrFramework",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1595,6 +1783,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcrilNrLogger",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1622,6 +1814,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcrilNrQtiBus",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1650,6 +1846,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcrilNrQtiMutex",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1675,6 +1875,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcrildatactl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1701,6 +1905,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqdi",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1734,6 +1942,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqdp",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1765,6 +1977,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqmi_client_helper",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1797,6 +2013,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqmimotext",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1821,6 +2041,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqmiservices",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1846,6 +2070,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqtikeymaster4",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1881,6 +2109,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "librcc",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1909,6 +2141,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libril-db",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1939,6 +2175,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libril-qc-ltedirectdisc",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1963,6 +2203,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libril-qc-radioconfig",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -1987,6 +2231,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libril-qcril-hook-oem",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2015,6 +2263,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "librilqmimiscservices",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2040,6 +2292,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "librilqmiservices",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2065,6 +2321,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libscveCommon",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2093,6 +2353,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libscveCommon_stub",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2118,6 +2382,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libscveObjectSegmentation",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2145,6 +2413,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libscveObjectSegmentation_stub",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2171,6 +2443,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libscveObjectTracker",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2199,6 +2475,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libscveObjectTracker_stub",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2227,6 +2507,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsnsapi-stock",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2257,6 +2541,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libssc-stock",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2290,6 +2578,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwms",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2326,6 +2618,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libwqe",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2367,6 +2663,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libxml",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2394,6 +2694,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "qcrilMarshal",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2418,6 +2722,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "qcrild_libqcrilnrutils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2442,6 +2750,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "qtiril-utils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2468,6 +2780,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "qtiwakelock",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2495,6 +2811,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "sensors.moto",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2505,6 +2825,7 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/sensors.moto.so",
             ],
             shared_libs: [
+                "libbase_shim",
                 "android.hardware.sensors@1.0",
                 "android.hardware.sensors@2.0",
                 "android.hardware.sensors@2.0-ScopedWakelock",
@@ -2532,6 +2853,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "sensors.ssc",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2575,6 +2900,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2610,6 +2939,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2648,6 +2981,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2688,6 +3025,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.factory@2.3",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2730,6 +3071,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.mwqem@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2758,6 +3103,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.data.slm@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2786,6 +3135,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.cne.internal.api@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2815,6 +3168,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.cne.internal.constants@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2843,6 +3200,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.cne.internal.server@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2872,6 +3233,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.connection@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2900,6 +3265,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.connection@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2929,6 +3298,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.dynamicdds@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2957,6 +3330,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.iwlan@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2990,6 +3367,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.latency@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3018,6 +3399,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.lce@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3046,6 +3431,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.data.qmi@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3074,6 +3463,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.mwqemadapter@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3102,6 +3495,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.am@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3130,6 +3527,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3158,6 +3559,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3187,6 +3592,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.10",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3225,6 +3634,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3255,6 +3668,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.3",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3286,6 +3703,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.4",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3318,6 +3739,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.5",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3351,6 +3776,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.6",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3385,6 +3814,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.7",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3420,6 +3853,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.8",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3456,6 +3893,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.ims@1.9",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3493,6 +3934,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.internal.deviceinfo@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3521,6 +3966,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.lpa@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3549,6 +3998,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.lpa@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3578,6 +4031,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.lpa@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3608,6 +4065,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qcrilhook@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3636,6 +4097,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3664,6 +4129,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3694,6 +4163,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3725,6 +4198,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3757,6 +4234,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.3",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3790,6 +4271,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.4",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3825,6 +4310,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.5",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3861,6 +4350,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.6",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3897,6 +4390,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.qtiradio@2.7",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3935,6 +4432,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3963,6 +4464,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -3992,6 +4497,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4022,6 +4531,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_client@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4050,6 +4563,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_client@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4079,6 +4596,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_client@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4109,6 +4630,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.radio.uim_remote_server@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4137,6 +4662,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.slmadapter@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4165,6 +4694,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.vpp@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4194,6 +4727,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.callcapability@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4222,6 +4759,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.callinfo@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4250,6 +4791,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.configservice@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4278,6 +4823,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.configservice@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4307,6 +4856,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.connection@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4335,6 +4888,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.factory@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4365,6 +4922,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.factory@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4397,6 +4958,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.factory@2.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4430,6 +4995,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.factory@2.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4467,6 +5036,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.factory@2.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4507,6 +5080,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4535,6 +5112,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4564,6 +5145,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@2.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4592,6 +5177,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsconfig@2.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4621,6 +5210,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcssip@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4649,6 +5242,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcssip@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4678,6 +5275,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcssip@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4708,6 +5309,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsuce@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4736,6 +5341,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsuce@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4765,6 +5374,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ims.rcsuce@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4795,6 +5408,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.0-service-Impl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4828,6 +5445,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.0_vendor",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     stem: "vendor.qti.imsrtpservice@3.0",
     owner: "motorola",
     strip: {
@@ -4857,6 +5478,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.latency@2.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4885,6 +5510,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.latency@2.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4914,6 +5543,10 @@ cc_prebuilt_library_shared {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_bm2n06_bin",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "bm2n06.bin",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/bm2n06.bin",
@@ -4923,6 +5556,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_bm2n08_bin",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "bm2n08.bin",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/bm2n08.bin",
@@ -4932,6 +5569,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_bm2n12_bin",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "bm2n12.bin",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/bm2n12.bin",
@@ -4941,6 +5582,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_bm2n13_bin",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "bm2n13.bin",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/bm2n13.bin",
@@ -4950,6 +5595,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_bm2n14_bin",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "bm2n14.bin",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/bm2n14.bin",
@@ -4959,6 +5608,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_bm2n15_bin",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "bm2n15.bin",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/bm2n15.bin",
@@ -4968,6 +5621,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_capi_v2_aptX_CLHDAD_Encoder_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "capi_v2_aptX_CLHDAD_Encoder.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/capi_v2_aptX_CLHDAD_Encoder.so",
@@ -4977,6 +5634,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libadsp_jpege_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libadsp_jpege_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libadsp_jpege_skel.so",
@@ -4986,6 +5647,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libapps_mem_heap_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libapps_mem_heap.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libapps_mem_heap.so",
@@ -4995,6 +5660,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libbitml_nsp_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libbitml_nsp_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libbitml_nsp_skel.so",
@@ -5004,6 +5673,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libbitml_nsp_v2_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libbitml_nsp_v2_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libbitml_nsp_v2_skel.so",
@@ -5013,6 +5686,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libcamera_nn_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libcamera_nn_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libcamera_nn_skel.so",
@@ -5022,6 +5699,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libdspCV_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libdspCV_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libdspCV_skel.so",
@@ -5030,16 +5711,11 @@ prebuilt_rfsa {
 }
 
 prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libdsp_streamer_binning_so",
-    filename: "libdsp_streamer_binning.so",
-    owner: "motorola",
-    src: "proprietary/vendor/lib/rfsa/adsp/libdsp_streamer_binning.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libfastcvadsp_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libfastcvadsp.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libfastcvadsp.so",
@@ -5049,6 +5725,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libfastcvdsp_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libfastcvdsp_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libfastcvdsp_skel.so",
@@ -5058,6 +5738,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libhdr_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libhdr_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libhdr_skel.so",
@@ -5066,16 +5750,11 @@ prebuilt_rfsa {
 }
 
 prebuilt_rfsa {
-    name: "vendor_lib_rfsa_adsp_libmctfengine_skel_so",
-    filename: "libmctfengine_skel.so",
-    owner: "motorola",
-    src: "proprietary/vendor/lib/rfsa/adsp/libmctfengine_skel.so",
-    relative_install_path: "adsp",
-    soc_specific: true,
-}
-
-prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libneat_1_1_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libneat_1_1_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libneat_1_1_skel.so",
@@ -5085,6 +5764,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libscveObjectSegmentation_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libscveObjectSegmentation_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libscveObjectSegmentation_skel.so",
@@ -5094,6 +5777,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libscveT2T_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libscveT2T_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libscveT2T_skel.so",
@@ -5103,6 +5790,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libsns_device_mode_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libsns_device_mode_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libsns_device_mode_skel.so",
@@ -5112,6 +5803,10 @@ prebuilt_rfsa {
 
 prebuilt_rfsa {
     name: "vendor_lib_rfsa_adsp_libsns_low_lat_stream_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     filename: "libsns_low_lat_stream_skel.so",
     owner: "motorola",
     src: "proprietary/vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so",
@@ -5121,6 +5816,10 @@ prebuilt_rfsa {
 
 cc_prebuilt_library_shared {
     name: "com.qualcomm.qti.dpm.api@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5149,6 +5848,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsvideocodec",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5184,6 +5887,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsvt",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5226,6 +5933,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsvtextutils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5258,6 +5969,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "lib-imsvtutils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5287,6 +6002,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdpmctmgr",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5318,6 +6037,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdpmfdmgr",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5349,6 +6072,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdpmframework",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5383,6 +6110,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libdpmtcm",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5414,6 +6145,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libimscamera_jni",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5442,6 +6177,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libimsmedia_jni",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5473,6 +6212,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.ImsRtpService-V1-ndk",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5498,33 +6241,11 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.diaghal-V1-ndk",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/system_ext/lib64/vendor.qti.diaghal-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "android.hardware.common-V2-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    system_ext_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5553,6 +6274,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.imsrtpservice@3.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -5582,6 +6307,10 @@ cc_prebuilt_library_shared {
 
 android_app_import {
     name: "CneApp",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     apk: "proprietary/vendor/app/CneApp/CneApp.apk",
     required: [
@@ -5596,6 +6325,10 @@ android_app_import {
 
 android_app_import {
     name: "IWlanService",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     apk: "proprietary/vendor/app/IWlanService/IWlanService.apk",
     certificate: "platform",
@@ -5607,6 +6340,10 @@ android_app_import {
 
 android_app_import {
     name: "uimgbaservice",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     apk: "proprietary/product/app/uimgbaservice/uimgbaservice.apk",
     certificate: "platform",
@@ -5618,6 +6355,10 @@ android_app_import {
 
 android_app_import {
     name: "ImsRcsService",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     apk: "proprietary/system_ext/app/ImsRcsService/ImsRcsService.apk",
     certificate: "platform",
@@ -5629,6 +6370,10 @@ android_app_import {
 
 android_app_import {
     name: "QtiTelephonyService",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     apk: "proprietary/system_ext/app/QtiTelephonyService/QtiTelephonyService.apk",
     certificate: "platform",
@@ -5640,6 +6385,10 @@ android_app_import {
 
 android_app_import {
     name: "ims",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     apk: "proprietary/system_ext/priv-app/ims/ims.apk",
     certificate: "platform",
@@ -5652,6 +6401,10 @@ android_app_import {
 
 android_app_import {
     name: "qcrilmsgtunnel",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     apk: "proprietary/system_ext/priv-app/qcrilmsgtunnel/qcrilmsgtunnel.apk",
     certificate: "platform",
@@ -5664,6 +6417,10 @@ android_app_import {
 
 dex_import {
     name: "tcmclient",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system/framework/tcmclient.jar",
@@ -5672,6 +6429,10 @@ dex_import {
 
 dex_import {
     name: "uimgbalibrary",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/product/framework/uimgbalibrary.jar",
@@ -5681,6 +6442,10 @@ dex_import {
 
 dex_import {
     name: "uimgbamanagerlibrary",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/product/framework/uimgbamanagerlibrary.jar",
@@ -5690,6 +6455,10 @@ dex_import {
 
 dex_import {
     name: "uimservicelibrary",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/product/framework/uimservicelibrary.jar",
@@ -5699,6 +6468,10 @@ dex_import {
 
 dex_import {
     name: "com.qti.dpmframework",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/com.qti.dpmframework.jar",
@@ -5708,6 +6481,10 @@ dex_import {
 
 dex_import {
     name: "dpmapi",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/dpmapi.jar",
@@ -5716,16 +6493,11 @@ dex_import {
 }
 
 dex_import {
-    name: "moto-telephony",
-    owner: "motorola",
-    jars: [
-        "proprietary/system_ext/framework/moto-telephony.jar",
-    ],
-    system_ext_specific: true,
-}
-
-dex_import {
     name: "qcrilhook",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/qcrilhook.jar",
@@ -5735,6 +6507,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.configservice-V1.0-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.configservice-V1.0-java.jar",
@@ -5744,6 +6520,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.configservice-V1.1-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.configservice-V1.1-java.jar",
@@ -5753,6 +6533,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.connection-V1.0-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.connection-V1.0-java.jar",
@@ -5762,6 +6546,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.factory-V1.1-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.factory-V1.1-java.jar",
@@ -5771,6 +6559,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.factory-V2.0-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.factory-V2.0-java.jar",
@@ -5780,6 +6572,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.factory-V2.1-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.factory-V2.1-java.jar",
@@ -5789,6 +6585,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.factory-V2.2-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.factory-V2.2-java.jar",
@@ -5798,6 +6598,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.rcssip-V1.0-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.rcssip-V1.0-java.jar",
@@ -5807,6 +6611,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.rcssip-V1.1-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.rcssip-V1.1-java.jar",
@@ -5816,6 +6624,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.rcssip-V1.2-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.rcssip-V1.2-java.jar",
@@ -5825,6 +6637,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.rcsuce-V1.0-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.rcsuce-V1.0-java.jar",
@@ -5834,6 +6650,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.rcsuce-V1.1-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.rcsuce-V1.1-java.jar",
@@ -5843,6 +6663,10 @@ dex_import {
 
 dex_import {
     name: "vendor.qti.ims.rcsuce-V1.2-java",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     jars: [
         "proprietary/system_ext/framework/vendor.qti.ims.rcsuce-V1.2-java.jar",
@@ -5852,6 +6676,10 @@ dex_import {
 
 cc_prebuilt_binary {
     name: "adpl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -5887,6 +6715,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "cnd",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -5933,6 +6765,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "dpmQmiMgr",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -5969,6 +6805,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.gatekeeper@1.0-service-qti",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -5999,6 +6839,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "android.hardware.keymaster@4.1-service-qti",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6034,6 +6878,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "qcrilNrd",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6065,6 +6913,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "ims_rtp_daemon",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6105,6 +6957,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "imsdaemon",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6137,6 +6993,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "ks",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6164,6 +7024,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "mbm_spy",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6189,6 +7053,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "netmgrd",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6236,6 +7104,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "port-bridge",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6263,6 +7135,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "qmi_motext_hook",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6299,6 +7175,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "qmipriod",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6327,6 +7207,10 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "qti",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6362,6 +7246,10 @@ cc_prebuilt_binary {
 
 sh_binary {
     name: "qtigetprop",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     src: "proprietary/vendor/bin/qtigetprop",
     filename: "qtigetprop",
@@ -6370,6 +7258,10 @@ sh_binary {
 
 sh_binary {
     name: "qtisetprop",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     src: "proprietary/vendor/bin/qtisetprop",
     filename: "qtisetprop",
@@ -6378,6 +7270,10 @@ sh_binary {
 
 cc_prebuilt_binary {
     name: "dpmd",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     target: {
         android_arm64: {
@@ -6410,6 +7306,10 @@ cc_prebuilt_binary {
 
 install_symlink {
     name: "system_ext_priv-app_ims_lib_arm64_libimscamera_jni_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     system_ext_specific: true,
     installed_location: "priv-app/ims/lib/arm64/libimscamera_jni.so",
     symlink_target: "/system_ext/lib64/libimscamera_jni.so",
@@ -6417,6 +7317,10 @@ install_symlink {
 
 install_symlink {
     name: "system_ext_priv-app_ims_lib_arm64_libimsmedia_jni_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     system_ext_specific: true,
     installed_location: "priv-app/ims/lib/arm64/libimsmedia_jni.so",
     symlink_target: "/system_ext/lib64/libimsmedia_jni.so",
@@ -6424,6 +7328,10 @@ install_symlink {
 
 install_symlink {
     name: "vendor_lib64_rfsa_adsp_libsns_device_mode_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     soc_specific: true,
     installed_location: "lib64/rfsa/adsp/libsns_device_mode_skel.so",
     symlink_target: "/vendor/lib/rfsa/adsp/libsns_device_mode_skel.so",
@@ -6431,6 +7339,10 @@ install_symlink {
 
 install_symlink {
     name: "vendor_lib64_rfsa_adsp_libsns_low_lat_stream_skel_so",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     soc_specific: true,
     installed_location: "lib64/rfsa/adsp/libsns_low_lat_stream_skel.so",
     symlink_target: "/vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so",
@@ -6515,6 +7427,59 @@ filegroup {
         "proprietary/vendor/etc/qcril_database/upgrade/other/3_version_update_wps_config_qcrilnr.sql",
         "proprietary/vendor/etc/qcril_database/upgrade/other/6_version_change_property_table_qcrilnr.sql",
     ],
+}
+
+prebuilt_rfsa {
+    name: "vendor_lib_rfsa_adsp_libdsp_streamer_binning_so",
+    filename: "libdsp_streamer_binning.so",
+    owner: "motorola",
+    src: "proprietary/vendor/lib/rfsa/adsp/libdsp_streamer_binning.so",
+    relative_install_path: "adsp",
+    soc_specific: true,
+}
+
+prebuilt_rfsa {
+    name: "vendor_lib_rfsa_adsp_libmctfengine_skel_so",
+    filename: "libmctfengine_skel.so",
+    owner: "motorola",
+    src: "proprietary/vendor/lib/rfsa/adsp/libmctfengine_skel.so",
+    relative_install_path: "adsp",
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.diaghal-V1-ndk",
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/system_ext/lib64/vendor.qti.diaghal-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    system_ext_specific: true,
+}
+
+dex_import {
+    name: "moto-telephony",
+    owner: "motorola",
+    jars: [
+        "proprietary/system_ext/framework/moto-telephony.jar",
+    ],
+    system_ext_specific: true,
 }
 
 cc_prebuilt_library_shared {
@@ -6820,42 +7785,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "android.hardware.bluetooth@1.0-impl-qti",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libdiag",
-                "libqmi_cci",
-                "libbtnv",
-                "android.hardware.bluetooth@1.0",
-                "libsoc_helper",
-                "libqmiservices",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "android.hardware.gnss-aidl-impl-qti",
     owner: "motorola",
     strip: {
@@ -7026,103 +7955,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.bluetooth_sar@1.1-impl",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "libutils",
-                "liblog",
-                "libbase",
-                "libcutils",
-                "vendor.qti.hardware.bluetooth_sar@1.0",
-                "vendor.qti.hardware.bluetooth_sar@1.1",
-                "android.hardware.bluetooth@1.0-impl-qti",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.btconfigstore@1.0-impl",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "vendor.qti.hardware.btconfigstore@1.0",
-                "android.hardware.bluetooth@1.0-impl-qti",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.btconfigstore@2.0-impl",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "vendor.qti.hardware.btconfigstore@2.0",
-                "android.hardware.bluetooth@1.0-impl-qti",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.capabilityconfigstore@1.0-impl",
     owner: "motorola",
     strip: {
@@ -7142,41 +7974,6 @@ cc_prebuilt_library_shared {
                 "libhidlbase",
                 "libxml2",
                 "vendor.qti.hardware.capabilityconfigstore@1.0",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    relative_install_path: "hw",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.fm@1.0-impl",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/hw/vendor.qti.hardware.fm@1.0-impl.so",
-            ],
-            shared_libs: [
-                "libbase",
-                "libcutils",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "vendor.qti.hardware.fm@1.0",
-                "android.hardware.bluetooth@1.0-impl-qti",
-                "libqmi_cci",
-                "libqmiservices",
-                "libqmi",
                 "libc++",
                 "libc",
                 "libm",
@@ -9264,35 +10061,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libjnihelper",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libjnihelper.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libqmiservices",
-                "libqmi_cci",
-                "libcacertclient",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libkernelmanager",
     owner: "motorola",
     strip: {
@@ -9657,36 +10425,6 @@ cc_prebuilt_library_shared {
                 "libgps.utils",
                 "libloc_base_util",
                 "libc++",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libloc_qwes_iface",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libloc_qwes_iface.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libgps.utils",
-                "libqcbor",
-                "libminksocket_vendor",
-                "libc++",
-                "libc",
                 "libm",
                 "libdl",
             ],
@@ -10550,105 +11288,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqcc_file_agent",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqcc_file_agent.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libbase",
-                "libfmq",
-                "libhidlbase",
-                "vendor.qti.hardware.qccsyshal@1.0",
-                "vendor.qti.hardware.qccsyshal@1.1",
-                "vendor.qti.hardware.qccsyshal@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libqcc_sdk",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqcc_sdk.so",
-            ],
-            shared_libs: [
-                "libbinder_shim",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libprotobuf-cpp-lite-21.7",
-                "libbinder",
-                "libbase",
-                "libz",
-                "vendor.qti.hardware.qccsyshal@1.2",
-                "libhidlbase",
-                "libfmq",
-                "libcrypto",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libqcci_legacy",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqcci_legacy.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libdiag",
-                "libidl",
-                "libqmi_client_qmux",
-                "libqmi_legacy",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libqconfigclient",
     owner: "motorola",
     strip: {
@@ -10833,37 +11472,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqmi",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqmi.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libqmi_client_qmux",
-                "libdiag",
-                "libdsutils",
-                "libqmiservices",
-                "libidl",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libqmi_cci",
     owner: "motorola",
     strip: {
@@ -10879,36 +11487,6 @@ cc_prebuilt_library_shared {
                 "libutils",
                 "libqmi_encdec",
                 "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libqmi_client_qmux",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqmi_client_qmux.so",
-            ],
-            shared_libs: [
-                "libdiag",
-                "libdsutils",
-                "libqmiservices",
-                "libidl",
-                "liblog",
-                "libcutils",
                 "libc++",
                 "libc",
                 "libm",
@@ -10976,37 +11554,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "libqmi_csvt_srvc",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqmi_csvt_srvc.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libdiag",
-                "libqmi_legacy",
-                "libqmiservices",
-                "libqcci_legacy",
-                "libqmi_client_qmux",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "libqmi_encdec",
     owner: "motorola",
     strip: {
@@ -11020,63 +11567,6 @@ cc_prebuilt_library_shared {
             shared_libs: [
                 "libcutils",
                 "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libqmi_legacy",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqmi_legacy.so",
-            ],
-            shared_libs: [
-                "libcutils",
-                "libqmi_client_qmux",
-                "libdiag",
-                "libdsutils",
-                "libqmiservices",
-                "libidl",
-                "liblog",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "libqmiextservices",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/libqmiextservices.so",
-            ],
-            shared_libs: [
-                "libidl",
-                "libqmiservices",
                 "libc++",
                 "libc",
                 "libm",
@@ -13371,63 +13861,6 @@ cc_prebuilt_library_shared {
 }
 
 cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.bluetooth_sar@1.0",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.bluetooth_sar@1.1",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so",
-            ],
-            shared_libs: [
-                "vendor.qti.hardware.bluetooth_sar@1.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.bttpi-V3-ndk",
     owner: "motorola",
     strip: {
@@ -13492,121 +13925,6 @@ cc_prebuilt_library_shared {
                 "proprietary/vendor/lib64/vendor.qti.hardware.dsp@1.0.so",
             ],
             shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.fm@1.0",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.fm@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.qccsyshal@1.0",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so",
-            ],
-            shared_libs: [
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.qccsyshal@1.1",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.qccsyshal@1.1.so",
-            ],
-            shared_libs: [
-                "vendor.qti.hardware.qccsyshal@1.0",
-                "libhidlbase",
-                "liblog",
-                "libutils",
-                "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.hardware.qccsyshal@1.2",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.hardware.qccsyshal@1.2.so",
-            ],
-            shared_libs: [
-                "vendor.qti.hardware.qccsyshal@1.0",
-                "vendor.qti.hardware.qccsyshal@1.1",
                 "libhidlbase",
                 "liblog",
                 "libutils",
@@ -13991,66 +14309,6 @@ cc_prebuilt_library_shared {
                 "liblog",
                 "libutils",
                 "libcutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.qccvndhal_aidl-V1-ndk",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so",
-            ],
-            shared_libs: [
-                "libbinder_ndk",
-                "android.hardware.common-V2-ndk",
-                "android.hardware.common.fmq-V1-ndk",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_library_shared {
-    name: "vendor.qti.qccvndhal_aidl-halimpl",
-    owner: "motorola",
-    strip: {
-        none: true,
-    },
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/lib64/vendor.qti.qccvndhal_aidl-halimpl.so",
-            ],
-            shared_libs: [
-                "libutils",
-                "libfmq",
-                "libcutils",
-                "liblog",
-                "libbase",
-                "libbinder",
-                "libbinder_ndk",
-                "android.hardware.common-V2-ndk",
-                "vendor.qti.qccvndhal_aidl-V1-ndk",
                 "libc++",
                 "libc",
                 "libm",
@@ -15282,15 +15540,6 @@ prebuilt_etc_xml {
 }
 
 prebuilt_etc_xml {
-    name: "vendor.qti.qccvndhal_aidl-service.xml",
-    owner: "motorola",
-    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml",
-    filename_from_src: true,
-    sub_dir: "vintf/manifest",
-    soc_specific: true,
-}
-
-prebuilt_etc_xml {
     name: "vendor.qti.qspmhal-service.xml",
     owner: "motorola",
     src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.qspmhal-service.xml",
@@ -15597,44 +15846,6 @@ cc_prebuilt_binary {
         none: true,
     },
     prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "android.hardware.bluetooth@1.0-service-qti",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti",
-            ],
-            shared_libs: [
-                "liblog",
-                "libcutils",
-                "libutils",
-                "libhidlbase",
-                "android.hardware.bluetooth@1.0",
-                "libsoc_helper",
-                "vendor.qti.hardware.fm@1.0",
-                "com.dsi.ant@1.0",
-                "vendor.qti.hardware.bluetooth_sar@1.0",
-                "vendor.qti.hardware.bluetooth_sar@1.1",
-                "vendor.qti.hardware.btconfigstore@1.0",
-                "vendor.qti.hardware.btconfigstore@2.0",
-                "libqti_vndfwk_detect_vendor",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
     soc_specific: true,
 }
 
@@ -15996,41 +16207,6 @@ cc_prebuilt_binary {
                 "libbinder_ndk",
                 "vendor.qti.hardware.soter-V1-ndk",
                 "vendor.qti.hardware.soter-impl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    relative_install_path: "hw",
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "vendor.qti.media.c2@1.0-service",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/hw/vendor.qti.media.c2@1.0-service",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "liblog",
-                "libcodec2_vndk",
-                "android.hardware.media.c2@1.0",
-                "libavservices_minijail",
-                "libbinder",
-                "libhidlbase",
-                "libvndksupport",
-                "libcodec2_hidl@1.0",
                 "libc++",
                 "libc",
                 "libm",
@@ -16639,50 +16815,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qcc-vendor",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/qcc-vendor",
-            ],
-            shared_libs: [
-                "libbinder_shim",
-                "libcutils",
-                "liblog",
-                "libutils",
-                "libprotobuf-cpp-lite-21.7",
-                "libqcc_file_agent",
-                "libqcc_sdk",
-                "libqmi_cci",
-                "libqmiservices",
-                "libidl",
-                "libz",
-                "libbase",
-                "libfmq",
-                "libhidlbase",
-                "libbinder",
-                "libbinder_ndk",
-                "android.hardware.common-V2-ndk",
-                "vendor.qti.qccvndhal_aidl-V1-ndk",
-                "vendor.qti.qccvndhal_aidl-halimpl",
-                "vendor.qti.hardware.qccsyshal@1.2",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "qconfigfunctest",
     owner: "motorola",
     target: {
@@ -16848,41 +16980,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "qwesd",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/qwesd",
-            ],
-            shared_libs: [
-                "libqcbor",
-                "libminksocket_vendor",
-                "libminkdescriptor",
-                "libcrypto",
-                "libQSEEComAPI",
-                "libcurl",
-                "libqmi_csi",
-                "liblog",
-                "libutils",
-                "libavservices_minijail",
-                "libdsi_netctrl",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "rmt_storage",
     owner: "motorola",
     target: {
@@ -16944,40 +17041,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "shsusrd",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/shsusrd",
-            ],
-            shared_libs: [
-                "libutils",
-                "libcutils",
-                "libshsc",
-                "libconfigdb",
-                "libcrypto",
-                "libdsutils",
-                "liblog",
-                "libssl",
-                "libqmi_cci",
-                "libqmi_common_so",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "sns_mot_client",
     owner: "motorola",
     target: {
@@ -17020,42 +17083,6 @@ cc_prebuilt_binary {
                 "liblog",
                 "libcutils",
                 "libutils",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
-    name: "ssgtzd",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/ssgtzd",
-            ],
-            shared_libs: [
-                "libqcbor",
-                "libminksocket_vendor",
-                "libminkdescriptor",
-                "liblog",
-                "libutils",
-                "libjsoncpp",
-                "libcutils",
-                "libqrtr",
-                "libdsi_netctrl",
-                "libqmi_common_so",
-                "libqmi_csi",
-                "libqmi_cci",
                 "libc++",
                 "libc",
                 "libm",
@@ -17418,49 +17445,6 @@ cc_prebuilt_binary {
 }
 
 cc_prebuilt_binary {
-    name: "xtra-daemon",
-    owner: "motorola",
-    target: {
-        android_arm64: {
-            srcs: [
-                "proprietary/vendor/bin/xtra-daemon",
-            ],
-            shared_libs: [
-                "libbinder_shim",
-                "libutils",
-                "libcutils",
-                "libcrypto",
-                "libssl",
-                "libsqlite",
-                "libgps.utils",
-                "libloc_core",
-                "libizat_core",
-                "liblbs_core",
-                "liblog",
-                "libandroid_net",
-                "libavservices_minijail",
-                "libsys_info_cache",
-                "libpal_net_if",
-                "libbinder",
-                "libbinder_ndk",
-                "libqcc_sdk",
-                "libqcc_file_agent",
-                "libc++",
-                "libc",
-                "libm",
-                "libdl",
-            ],
-        },
-    },
-    compile_multilib: "64",
-    strip: {
-        none: true,
-    },
-    prefer: true,
-    soc_specific: true,
-}
-
-cc_prebuilt_binary {
     name: "xtwifi-client",
     owner: "motorola",
     target: {
@@ -17585,7 +17569,1116 @@ install_symlink {
 }
 
 cc_prebuilt_library_shared {
+    name: "android.hardware.bluetooth@1.0-impl-qti",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/android.hardware.bluetooth@1.0-impl-qti.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libdiag",
+                "libqmi_cci",
+                "libbtnv",
+                "android.hardware.bluetooth@1.0",
+                "libsoc_helper",
+                "libqmiservices",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.bluetooth_sar@1.1-impl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.bluetooth_sar@1.1-impl.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "libutils",
+                "liblog",
+                "libbase",
+                "libcutils",
+                "vendor.qti.hardware.bluetooth_sar@1.0",
+                "vendor.qti.hardware.bluetooth_sar@1.1",
+                "android.hardware.bluetooth@1.0-impl-qti",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.btconfigstore@1.0-impl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.btconfigstore@1.0-impl.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "vendor.qti.hardware.btconfigstore@1.0",
+                "android.hardware.bluetooth@1.0-impl-qti",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.btconfigstore@2.0-impl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.btconfigstore@2.0-impl.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "vendor.qti.hardware.btconfigstore@2.0",
+                "android.hardware.bluetooth@1.0-impl-qti",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.fm@1.0-impl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/hw/vendor.qti.hardware.fm@1.0-impl.so",
+            ],
+            shared_libs: [
+                "libbase",
+                "libcutils",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "vendor.qti.hardware.fm@1.0",
+                "android.hardware.bluetooth@1.0-impl-qti",
+                "libqmi_cci",
+                "libqmiservices",
+                "libqmi",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    relative_install_path: "hw",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libjnihelper",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libjnihelper.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libqmiservices",
+                "libqmi_cci",
+                "libcacertclient",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libloc_qwes_iface",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libloc_qwes_iface.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libgps.utils",
+                "libqcbor",
+                "libminksocket_vendor",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqcc_file_agent",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqcc_file_agent.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libbase",
+                "libfmq",
+                "libhidlbase",
+                "vendor.qti.hardware.qccsyshal@1.0",
+                "vendor.qti.hardware.qccsyshal@1.1",
+                "vendor.qti.hardware.qccsyshal@1.2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqcc_sdk",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqcc_sdk.so",
+            ],
+            shared_libs: [
+                "libbinder_shim",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libprotobuf-cpp-lite-21.7",
+                "libbinder",
+                "libbase",
+                "libz",
+                "vendor.qti.hardware.qccsyshal@1.2",
+                "libhidlbase",
+                "libfmq",
+                "libcrypto",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqcci_legacy",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqcci_legacy.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libdiag",
+                "libidl",
+                "libqmi_client_qmux",
+                "libqmi_legacy",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqmi.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libqmi_client_qmux",
+                "libdiag",
+                "libdsutils",
+                "libqmiservices",
+                "libidl",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi_client_qmux",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqmi_client_qmux.so",
+            ],
+            shared_libs: [
+                "libdiag",
+                "libdsutils",
+                "libqmiservices",
+                "libidl",
+                "liblog",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi_csvt_srvc",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqmi_csvt_srvc.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libdiag",
+                "libqmi_legacy",
+                "libqmiservices",
+                "libqcci_legacy",
+                "libqmi_client_qmux",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmi_legacy",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqmi_legacy.so",
+            ],
+            shared_libs: [
+                "libcutils",
+                "libqmi_client_qmux",
+                "libdiag",
+                "libdsutils",
+                "libqmiservices",
+                "libidl",
+                "liblog",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "libqmiextservices",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/libqmiextservices.so",
+            ],
+            shared_libs: [
+                "libidl",
+                "libqmiservices",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.bluetooth_sar@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.bluetooth_sar@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.bluetooth_sar@1.1.so",
+            ],
+            shared_libs: [
+                "vendor.qti.hardware.bluetooth_sar@1.0",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.fm@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.fm@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.qccsyshal@1.0",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.qccsyshal@1.0.so",
+            ],
+            shared_libs: [
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.qccsyshal@1.1",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.qccsyshal@1.1.so",
+            ],
+            shared_libs: [
+                "vendor.qti.hardware.qccsyshal@1.0",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.hardware.qccsyshal@1.2",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.hardware.qccsyshal@1.2.so",
+            ],
+            shared_libs: [
+                "vendor.qti.hardware.qccsyshal@1.0",
+                "vendor.qti.hardware.qccsyshal@1.1",
+                "libhidlbase",
+                "liblog",
+                "libutils",
+                "libcutils",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.qccvndhal_aidl-V1-ndk",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.qccvndhal_aidl-V1-ndk.so",
+            ],
+            shared_libs: [
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "android.hardware.common.fmq-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
+    name: "vendor.qti.qccvndhal_aidl-halimpl",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    strip: {
+        none: true,
+    },
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/lib64/vendor.qti.qccvndhal_aidl-halimpl.so",
+            ],
+            shared_libs: [
+                "libutils",
+                "libfmq",
+                "libcutils",
+                "liblog",
+                "libbase",
+                "libbinder",
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "vendor.qti.qccvndhal_aidl-V1-ndk",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    prefer: true,
+    soc_specific: true,
+}
+
+prebuilt_etc_xml {
+    name: "vendor.qti.qccvndhal_aidl-service.xml",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    src: "proprietary/vendor/etc/vintf/manifest/vendor.qti.qccvndhal_aidl-service.xml",
+    filename_from_src: true,
+    sub_dir: "vintf/manifest",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "android.hardware.bluetooth@1.0-service-qti",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/android.hardware.bluetooth@1.0-service-qti",
+            ],
+            shared_libs: [
+                "liblog",
+                "libcutils",
+                "libutils",
+                "libhidlbase",
+                "android.hardware.bluetooth@1.0",
+                "libsoc_helper",
+                "vendor.qti.hardware.fm@1.0",
+                "com.dsi.ant@1.0",
+                "vendor.qti.hardware.bluetooth_sar@1.0",
+                "vendor.qti.hardware.bluetooth_sar@1.1",
+                "vendor.qti.hardware.btconfigstore@1.0",
+                "vendor.qti.hardware.btconfigstore@2.0",
+                "libqti_vndfwk_detect_vendor",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "vendor.qti.media.c2@1.0-service",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/hw/vendor.qti.media.c2@1.0-service",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "liblog",
+                "libcodec2_vndk",
+                "android.hardware.media.c2@1.0",
+                "libavservices_minijail",
+                "libbinder",
+                "libhidlbase",
+                "libvndksupport",
+                "libcodec2_hidl@1.0",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    relative_install_path: "hw",
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "qcc-vendor",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/qcc-vendor",
+            ],
+            shared_libs: [
+                "libbinder_shim",
+                "libcutils",
+                "liblog",
+                "libutils",
+                "libprotobuf-cpp-lite-21.7",
+                "libqcc_file_agent",
+                "libqcc_sdk",
+                "libqmi_cci",
+                "libqmiservices",
+                "libidl",
+                "libz",
+                "libbase",
+                "libfmq",
+                "libhidlbase",
+                "libbinder",
+                "libbinder_ndk",
+                "android.hardware.common-V2-ndk",
+                "vendor.qti.qccvndhal_aidl-V1-ndk",
+                "vendor.qti.qccvndhal_aidl-halimpl",
+                "vendor.qti.hardware.qccsyshal@1.2",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "qwesd",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/qwesd",
+            ],
+            shared_libs: [
+                "libqcbor",
+                "libminksocket_vendor",
+                "libminkdescriptor",
+                "libcrypto",
+                "libQSEEComAPI",
+                "libcurl",
+                "libqmi_csi",
+                "liblog",
+                "libutils",
+                "libavservices_minijail",
+                "libdsi_netctrl",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "shsusrd",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/shsusrd",
+            ],
+            shared_libs: [
+                "libutils",
+                "libcutils",
+                "libshsc",
+                "libconfigdb",
+                "libcrypto",
+                "libdsutils",
+                "liblog",
+                "libssl",
+                "libqmi_cci",
+                "libqmi_common_so",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "ssgtzd",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/ssgtzd",
+            ],
+            shared_libs: [
+                "libqcbor",
+                "libminksocket_vendor",
+                "libminkdescriptor",
+                "liblog",
+                "libutils",
+                "libjsoncpp",
+                "libcutils",
+                "libqrtr",
+                "libdsi_netctrl",
+                "libqmi_common_so",
+                "libqmi_csi",
+                "libqmi_cci",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_binary {
+    name: "xtra-daemon",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
+    owner: "motorola",
+    target: {
+        android_arm64: {
+            srcs: [
+                "proprietary/vendor/bin/xtra-daemon",
+            ],
+            shared_libs: [
+                "libbinder_shim",
+                "libutils",
+                "libcutils",
+                "libcrypto",
+                "libssl",
+                "libsqlite",
+                "libgps.utils",
+                "libloc_core",
+                "libizat_core",
+                "liblbs_core",
+                "liblog",
+                "libandroid_net",
+                "libavservices_minijail",
+                "libsys_info_cache",
+                "libpal_net_if",
+                "libbinder",
+                "libbinder_ndk",
+                "libqcc_sdk",
+                "libqcc_file_agent",
+                "libc++",
+                "libc",
+                "libm",
+                "libdl",
+            ],
+        },
+    },
+    compile_multilib: "64",
+    strip: {
+        none: true,
+    },
+    prefer: true,
+    soc_specific: true,
+}
+
+cc_prebuilt_library_shared {
     name: "libqcodec2_base",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -17614,6 +18707,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcodec2_basecodec",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -17645,6 +18742,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcodec2_core",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -17678,6 +18779,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcodec2_hooks",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -17707,6 +18812,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcodec2_mockfilter",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -17740,6 +18849,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcodec2_platform",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -17770,6 +18883,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcodec2_utils",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -17808,6 +18925,10 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libqcodec2_v4l2codec",
+    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
+        "false": false,
+        default: true,
+    }),
     owner: "motorola",
     strip: {
         none: true,
