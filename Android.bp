@@ -793,10 +793,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libC2D2",
-    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
-        "false": false,
-        default: true,
-    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -2507,10 +2503,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "libsnsapi-stock",
-    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
-        "false": false,
-        default: true,
-    }),
     owner: "motorola",
     strip: {
         none: true,
@@ -4694,10 +4686,6 @@ cc_prebuilt_library_shared {
 
 cc_prebuilt_library_shared {
     name: "vendor.qti.hardware.vpp@1.2",
-    enabled: select(soong_config_variable("sm6375_common", "legacy_vendor_stack"), {
-        "false": false,
-        default: true,
-    }),
     owner: "motorola",
     strip: {
         none: true,
