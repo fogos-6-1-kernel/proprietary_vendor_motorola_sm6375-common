@@ -484,7 +484,6 @@ PRODUCT_COPY_FILES += \
     vendor/motorola/sm6375-common/proprietary/vendor/firmware/gen6_3_25_0_zap.b00:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.b00 \
     vendor/motorola/sm6375-common/proprietary/vendor/firmware/gen6_3_25_0_zap.b01:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.b01 \
     vendor/motorola/sm6375-common/proprietary/vendor/firmware/gen6_3_25_0_zap.b02:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.b02 \
-    vendor/motorola/sm6375-common/proprietary/vendor/firmware/gen6_3_25_0_zap.elf:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.elf \
     vendor/motorola/sm6375-common/proprietary/vendor/firmware/gen6_3_25_0_zap.mdt:$(TARGET_COPY_OUT_VENDOR)/firmware/gen6_3_25_0_zap.mdt \
     vendor/motorola/sm6375-common/proprietary/vendor/firmware/vpu20_1v.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v.mbn \
     vendor/motorola/sm6375-common/proprietary/vendor/firmware/vpu20_1v_unsigned.mbn:$(TARGET_COPY_OUT_VENDOR)/firmware/vpu20_1v_unsigned.mbn \
