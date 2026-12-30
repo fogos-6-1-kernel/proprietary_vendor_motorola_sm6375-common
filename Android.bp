@@ -15449,7 +15449,7 @@ cc_prebuilt_library_shared {
                 "libwfdmminterface",
                 "libmedia_helper",
                 "libaudioclient",
-                "libaudiofoundation",
+                "libaudiofoundation_system",
                 "audioclient-types-aidl-cpp",
                 "android.media.audio.common.types-V5-cpp",
                 "libwfdmmsrc_system",
